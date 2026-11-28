@@ -54,9 +54,8 @@ body{
     margin-bottom: 15px;
 }
 
-.card_body h3:hover{
+.card_body h3 a:hover{
     color: hsl(47, 88%, 63%);
-    padding: 10px
 }
 
 .describtion{
