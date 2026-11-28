@@ -48,13 +48,13 @@ body{
     font-weight: 550;
 }
 
-.card h3{
+.card h3 a{
     font-size: 20px;
     font-weight: 800;
     margin-bottom: 15px;
 }
 
-.card_body h3 a:hover{
+.card h3 a:hover{
     color: hsl(47, 88%, 63%);
 }
 
